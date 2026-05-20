@@ -1,0 +1,11 @@
+gradio
+pandas
+easyocr
+opencv-python-headless
+pymupdf
+passporteye
+pillow
+python-dateutil
+openpyxl
+pycountry
+Tesseract
