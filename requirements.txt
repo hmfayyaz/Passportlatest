@@ -1,11 +1,9 @@
-gradio
 pandas
+gradio
+opencv-python
+numpy
 easyocr
-opencv-python-headless
-pymupdf
-passporteye
-pillow
-python-dateutil
-openpyxl
+PyMuPDF
 pycountry
-Tesseract
+passporteye
+openpyxl
